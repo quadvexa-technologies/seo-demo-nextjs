@@ -1,0 +1,89 @@
+{
+  "capturedAt": "2026-12-12T06:35:53.104Z",
+  "allDefectsDetected": true,
+  "checks": [
+    {
+      "id": "NEG-01-SPA-SHELL",
+      "expected": "FAIL_DETECTED",
+      "caught": true,
+      "facts": {
+        "url": "http://127.0.0.1:3199/bad-spa-shell/",
+        "textChars": 0,
+        "words": 0,
+        "bytes": 122,
+        "lang": null,
+        "headings": 0,
+        "h1Count": 0,
+        "title": "x",
+        "description": null,
+        "canonical": null,
+        "robotsMeta": [],
+        "xRobotsTag": null,
+        "ogImage": null,
+        "images": 0,
+        "jsonLdBlocks": 0,
+        "types": [],
+        "charset": "utf-8"
+      },
+      "findingRules": [
+        "error:server-text",
+        "warn:html-lang",
+        "warn:main-landmark",
+        "warn:one-h1",
+        "warn:meta-description",
+        "warn:canonical",
+        "warn:og-image",
+        "info:json-ld",
+        "info:answer-first"
+      ]
+    },
+    {
+      "id": "NEG-02-CANONICAL-MISMATCH",
+      "expected": "FAIL_DETECTED",
+      "caught": true,
+      "declaredCanon": "http://127.0.0.1:3199/wrong-target/?email=leak@example.org"
+    },
+    {
+      "id": "NEG-03-BROKEN-HREFLANG-TARGET",
+      "expected": "FAIL_DETECTED",
+      "caught": true,
+      "hiTarget": "http://127.0.0.1:3199/bad-hreflang-hi-missing/",
+      "targetStatus": 404
+    },
+    {
+      "id": "NEG-04-SITEMAP-BACKSLASH-AND-404",
+      "expected": "FAIL_DETECTED",
+      "caught": true,
+      "hasBackslash": true,
+      "rankxExitCode": 1,
+      "findingRules": [
+        "error:loc-status",
+        "error:loc-status",
+        "info:lastmod-missing"
+      ]
+    },
+    {
+      "id": "NEG-05-SOFT-404-200",
+      "expected": "FAIL_DETECTED",
+      "caught": true,
+      "status": 200
+    },
+    {
+      "id": "NEG-06-MISSING-H1-LANG",
+      "expected": "FAIL_DETECTED",
+      "caught": true,
+      "findingRules": [
+        "error:server-text",
+        "warn:html-lang",
+        "warn:main-landmark",
+        "warn:one-h1",
+        "warn:meta-description",
+        "warn:canonical",
+        "warn:og-image",
+        "warn:img-alt",
+        "info:json-ld",
+        "info:answer-first"
+      ]
+    }
+  ]
+}

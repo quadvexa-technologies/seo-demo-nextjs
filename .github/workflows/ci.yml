@@ -1,0 +1,25 @@
+name: Verify Clean Repo, Typecheck & Protected Next.js Build
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  build-and-verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+      - name: Install locked dependencies cleanly
+        run: npm ci --ignore-scripts --no-fund
+      - name: Run security, secret & relative link check
+        run: node tests/verify-clean-repo.mjs
+      - name: TypeScript typecheck
+        run: npm run typecheck
+      - name: Production build (fail-closed DEMO_MODE=protected)
+        run: npm run build

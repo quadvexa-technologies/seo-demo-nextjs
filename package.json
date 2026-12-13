@@ -1,0 +1,34 @@
+{
+  "name": "flowpilot-workspace-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "FlowPilot Workspace bilingual (EN/HI) Next.js App Router SSR+SSG SEO, GEO & AEO technical demonstration (derived from Cloudzyro template-saas-landing under MIT).",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "scripts": {
+    "dev": "next dev -H 127.0.0.1 -p 3104",
+    "build": "next build",
+    "start": "next start -H 127.0.0.1 -p 3104",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@mdx-js/loader": "3.1.1",
+    "@mdx-js/react": "3.1.1",
+    "@next/mdx": "16.5.1",
+    "next": "16.5.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "4.3.5",
+    "@types/mdx": "2.0.14",
+    "@types/node": "24.19.2",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "postcss": "8.5.32",
+    "tailwindcss": "4.3.5",
+    "typescript": "5.9.3"
+  }
+}

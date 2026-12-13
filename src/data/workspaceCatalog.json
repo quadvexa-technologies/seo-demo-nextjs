@@ -1,0 +1,127 @@
+{
+  "catalogVersion": "2026.12.1",
+  "updatedAt": "2026-12-11T09:30:00Z",
+  "notice": "Synthetic local workflow catalog stored in JSON and rendered per HTTP request via Next.js App Router dynamic SSR (no live database server required).",
+  "templates": [
+    {
+      "id": "tpl-client-onboarding",
+      "category": "onboarding",
+      "slaHours": 24,
+      "steps": 6,
+      "status": "active",
+      "updatedAt": "2026-12-11",
+      "en": {
+        "name": "B2B Client Onboarding Gate",
+        "categoryLabel": "Onboarding",
+        "summary": "Collects contract sign-off, access checklists, kickoff assignment, and Day-3 verification without manual email chasing.",
+        "ownerRole": "Delivery Lead"
+      },
+      "hi": {
+        "name": "B2B क्लाइंट ऑनबोर्डिंग गेट",
+        "categoryLabel": "ऑनबोर्डिंग",
+        "summary": "अनुबंध स्वीकृति, एक्सेस जांच सूची, किकऑफ़ असाइनमेंट और 3-दिवसीय सत्यापन को बिना ईमेल फॉलो-अप के पूरा करता है।",
+        "ownerRole": "डिलीवरी लीड"
+      }
+    },
+    {
+      "id": "tpl-monthly-compliance",
+      "category": "governance",
+      "slaHours": 48,
+      "steps": 5,
+      "status": "active",
+      "updatedAt": "2026-12-08",
+      "en": {
+        "name": "Monthly Security & Access Sign-Off",
+        "categoryLabel": "Governance",
+        "summary": "Runs recurring permission reviews with timestamped dual approval and downloadable JSON/CSV audit trail records.",
+        "ownerRole": "Operations Admin"
+      },
+      "hi": {
+        "name": "मासिक सुरक्षा और एक्सेस स्वीकृति",
+        "categoryLabel": "गवर्नेंस",
+        "summary": "समय-चिह्नित दोहरी स्वीकृति और डाउनलोड योग्य ऑडिट लॉग के साथ आवर्ती एक्सेस समीक्षा चलाता है।",
+        "ownerRole": "ऑपरेशंस एडमिन"
+      }
+    },
+    {
+      "id": "tpl-vendor-triage",
+      "category": "operations",
+      "slaHours": 16,
+      "steps": 4,
+      "status": "active",
+      "updatedAt": "2026-12-04",
+      "en": {
+        "name": "Vendor Risk & Intake Triage",
+        "categoryLabel": "Operations",
+        "summary": "Routes new software procurement requests through finance threshold rules and security owner checks.",
+        "ownerRole": "Procurement Ops"
+      },
+      "hi": {
+        "name": "वेंडर जोखिम और इनटेक ट्राइएज",
+        "categoryLabel": "ऑपरेशंस",
+        "summary": "नए सॉफ़्टवेयर खरीद अनुरोधों को वित्त सीमा नियमों और सुरक्षा स्वामी जांच से स्वचालित रूप से रूट करता है।",
+        "ownerRole": "प्रोक्योरमेंट ऑप्स"
+      }
+    },
+    {
+      "id": "tpl-release-readiness",
+      "category": "engineering",
+      "slaHours": 8,
+      "steps": 7,
+      "status": "active",
+      "updatedAt": "2026-11-28",
+      "en": {
+        "name": "Production Release Readiness Gate",
+        "categoryLabel": "Engineering",
+        "summary": "Enforces QA sign-off, rollback notes, accessibility validation, and automated SEO metadata diffing before promotion.",
+        "ownerRole": "Release Manager"
+      },
+      "hi": {
+        "name": "प्रोडक्शन रिलीज़ रेडीनेस गेट",
+        "categoryLabel": "इंजीनियरिंग",
+        "summary": "रिलीज़ से पहले QA स्वीकृति, रोलबैक नोट्स, एक्सेसिबिलिटी जांच और मेटाडेटा सत्यापन सुनिश्चित करता है।",
+        "ownerRole": "रिलीज़ मैनेजर"
+      }
+    },
+    {
+      "id": "tpl-support-escalation",
+      "category": "operations",
+      "slaHours": 4,
+      "steps": 4,
+      "status": "active",
+      "updatedAt": "2026-11-21",
+      "en": {
+        "name": "Tier-2 SLA Escalation Matrix",
+        "categoryLabel": "Operations",
+        "summary": "Tracks elapsed response time and reassigns high-severity tickets automatically before contractual breaches.",
+        "ownerRole": "Support Supervisor"
+      },
+      "hi": {
+        "name": "टियर-2 SLA एस्केलेशन मैट्रिक्स",
+        "categoryLabel": "ऑपरेशंस",
+        "summary": "प्रतिक्रिया समय की निगरानी करता है और सीमा समाप्त होने से पहले उच्च-प्राथमिकता टिकटों को स्वतः री-असाइन करता है।",
+        "ownerRole": "सपोर्ट सुपरवाइज़र"
+      }
+    },
+    {
+      "id": "tpl-retainer-close",
+      "category": "governance",
+      "slaHours": 72,
+      "steps": 5,
+      "status": "active",
+      "updatedAt": "2026-11-15",
+      "en": {
+        "name": "Monthly Client Retainer Close",
+        "categoryLabel": "Governance",
+        "summary": "Schedules recurring performance reporting, invoice approval checks, and next-month backlog prioritization.",
+        "ownerRole": "Account Strategist"
+      },
+      "hi": {
+        "name": "मासिक क्लाइंट रिटेनर क्लोज़",
+        "categoryLabel": "गवर्नेंस",
+        "summary": "आवर्ती प्रदर्शन रिपोर्टिंग, चालान सत्यापन और अगले महीने के कार्य प्राथमिकता क्रम को निर्धारित करता है।",
+        "ownerRole": "अकाउंट स्ट्रैटेजिस्ट"
+      }
+    }
+  ]
+}

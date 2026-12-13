@@ -1,0 +1,147 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Segoe UI", "Nirmala UI", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-sans: "Segoe UI", "Nirmala UI", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: "Cascadia Mono", Consolas, ui-monospace, monospace;
+
+  --color-forest: #0c2a22;
+  --color-forest-2: #123b30;
+  --color-forest-3: #1d5243;
+  --color-lime: #c8f051;
+  --color-lime-2: #e4f9a3;
+  --color-mint: #eef5ec;
+  --color-cream: #fbfbf6;
+  --color-ink: #0c1a16;
+  --color-slate: #3b4b45;
+  --color-line: #d4e0d4;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5.5rem;
+}
+
+body {
+  background: var(--color-cream);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+/* Devanagari typography metrics: prevent matra clipping and narrow-viewport overflow */
+html[lang="hi"] body {
+  line-height: 1.72;
+}
+
+html[lang="hi"] h1,
+html[lang="hi"] h2,
+html[lang="hi"] h3 {
+  line-height: 1.32;
+}
+
+html[lang="hi"] p,
+html[lang="hi"] li,
+html[lang="hi"] td,
+html[lang="hi"] th {
+  overflow-wrap: break-word;
+}
+
+::selection {
+  background: var(--color-lime);
+  color: var(--color-forest);
+}
+
+:focus-visible {
+  outline: 2px solid #285d0f;
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+.on-dark :focus-visible,
+.on-dark:focus-visible {
+  outline-color: var(--color-lime);
+}
+
+details > summary {
+  list-style: none;
+}
+details > summary::-webkit-details-marker {
+  display: none;
+}
+details[open] .faq-icon {
+  transform: rotate(45deg);
+}
+
+.prose {
+  font-size: 1.0625rem;
+  line-height: 1.75;
+  color: #1f2f2a;
+}
+.prose > * + * {
+  margin-top: 1.2em;
+}
+.prose h2 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1.55rem;
+  line-height: 1.28;
+  letter-spacing: -0.015em;
+  margin-top: 2em;
+  color: var(--color-ink);
+}
+.prose h3 {
+  font-weight: 600;
+  font-size: 1.15rem;
+  margin-top: 1.5em;
+  color: var(--color-ink);
+}
+.prose a {
+  color: #24570d;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.prose ul {
+  list-style: disc;
+  padding-left: 1.25rem;
+}
+.prose ol {
+  list-style: decimal;
+  padding-left: 1.25rem;
+}
+.prose li + li {
+  margin-top: 0.4em;
+}
+.prose li::marker {
+  color: #285d0f;
+}
+.prose blockquote {
+  border-left: 3px solid var(--color-lime);
+  background: var(--color-mint);
+  border-radius: 0 12px 12px 0;
+  padding: 1rem 1.25rem;
+  font-size: 1.08rem;
+  color: var(--color-ink);
+}
+.prose code {
+  font-family: var(--font-mono);
+  font-size: 0.875em;
+  background: var(--color-mint);
+  border-radius: 4px;
+  padding: 0.1em 0.35em;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    animation-delay: 0s !important;
+    transition-duration: 0.01ms !important;
+  }
+}

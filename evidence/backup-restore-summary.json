@@ -1,0 +1,26 @@
+{
+  "verifiedAtUtc": "2026-12-12T07:25:51.935Z",
+  "gitCommits": {
+    "upstreamImported": "e32146f41de6802978c81203ad99d055a681212b",
+    "baselineRunnable": "a072f6da687f11e9428429ac507e16bc9a541897",
+    "finalRemediated": "60cf9acc3b06d725b509c48758eb84a3b8b6c21d"
+  },
+  "coldBackup": {
+    "path": "backups/demo-04-final-remediated.zip (internal cold archive, SHA-256 retained)",
+    "bytes": 579012,
+    "sha256": "1C59E357D59496DEFC00EAF0D5D47E45F550B5B4C6DE4436B5F31C636CDF3028"
+  },
+  "restoreSmoke": {
+    "port": 3105,
+    "enStatus": 200,
+    "hiSsrStatus": 200,
+    "hiSsrContainsTemplate": true,
+    "untranslatedMissingStatus": 404,
+    "legacyRedirectStatus": 301
+  },
+  "footprint": {
+    "nodeModulesMb": 391.25,
+    "nextBuildMb": 55.32,
+    "freeDiskFGb": 82.31
+  }
+}

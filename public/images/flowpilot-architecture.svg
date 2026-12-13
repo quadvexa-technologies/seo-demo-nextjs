@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 420" width="840" height="420" role="img" aria-label="FlowPilot Next.js App Router SSG, SSR, and i18n SEO Architecture">
+  <rect width="840" height="420" rx="20" fill="#0c2a22"/>
+  <text x="42" y="50" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="18" font-weight="700">Next.js 16.5.1 App Router Hybrid Architecture (SSG + Dynamic SSR + i18n)</text>
+
+  <rect x="42" y="80" width="236" height="145" rx="14" fill="#123b30" stroke="#2c6757"/>
+  <text x="62" y="110" fill="#c8f051" font-family="Segoe UI, sans-serif" font-size="12" font-weight="700">1. STATIC &amp; SSG ROUTES</text>
+  <text x="62" y="138" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="14" font-weight="600">/, /en/*, /hi/* (32 routes)</text>
+  <text x="62" y="164" fill="#d5e7dd" font-family="Segoe UI, sans-serif" font-size="12">Prerendered HTML at build time</text>
+  <text x="62" y="184" fill="#d5e7dd" font-family="Segoe UI, sans-serif" font-size="12">Reciprocal hreflang &amp; JSON-LD</text>
+  <text x="62" y="204" fill="#d5e7dd" font-family="Segoe UI, sans-serif" font-size="12">generateStaticParams + 404 check</text>
+
+  <rect x="302" y="80" width="236" height="145" rx="14" fill="#123b30" stroke="#2c6757"/>
+  <text x="322" y="110" fill="#c8f051" font-family="Segoe UI, sans-serif" font-size="12" font-weight="700">2. REQUEST-TIME SSR</text>
+  <text x="322" y="138" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="14" font-weight="600">/en/templates/ &amp; /hi/templates/</text>
+  <text x="322" y="164" fill="#d5e7dd" font-family="Segoe UI, sans-serif" font-size="12">export dynamic = "force-dynamic"</text>
+  <text x="322" y="184" fill="#d5e7dd" font-family="Segoe UI, sans-serif" font-size="12">Reads workspaceCatalog.json live</text>
+  <text x="322" y="204" fill="#d5e7dd" font-family="Segoe UI, sans-serif" font-size="12">Updates immediately without rebuild</text>
+
+  <rect x="562" y="80" width="236" height="145" rx="14" fill="#123b30" stroke="#2c6757"/>
+  <text x="582" y="110" fill="#c8f051" font-family="Segoe UI, sans-serif" font-size="12" font-weight="700">3. PRIVACY &amp; ROUTING</text>
+  <text x="582" y="138" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="14" font-weight="600">Consent + 301 + Dual Mode</text>
+  <text x="582" y="164" fill="#d5e7dd" font-family="Segoe UI, sans-serif" font-size="12">Protected vs Audit X-Robots-Tag</text>
+  <text x="582" y="184" fill="#d5e7dd" font-family="Segoe UI, sans-serif" font-size="12">Zero pre-consent analytics/cookies</text>
+  <text x="582" y="204" fill="#d5e7dd" font-family="Segoe UI, sans-serif" font-size="12">Auto URL PII query parameter scrub</text>
+
+  <rect x="42" y="252" width="756" height="126" rx="14" fill="#eef5ec"/>
+  <text x="64" y="286" fill="#0c1a16" font-family="Segoe UI, sans-serif" font-size="15" font-weight="700">Crawler &amp; Search Engine Verification Boundary</text>
+  <text x="64" y="314" fill="#3b4b45" font-family="Segoe UI, sans-serif" font-size="13">• Clean POSIX trailing-slash canonical URLs &amp; single-hop 301 legacy redirects (/blog/, /pricing-old/)</text>
+  <text x="64" y="338" fill="#3b4b45" font-family="Segoe UI, sans-serif" font-size="13">• Untranslated technical release notes (/en/resources/audit-changelog/) omit broken Hindi hreflang; /hi/... returns 404</text>
+  <text x="64" y="362" fill="#3b4b45" font-family="Segoe UI, sans-serif" font-size="13">• Separate search bots vs AI training crawler rules in robots.txt and /api/ exclusion</text>
+</svg>

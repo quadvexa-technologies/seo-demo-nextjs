@@ -1,0 +1,377 @@
+{
+  "capturedAt": "2026-12-12T07:00:57.845Z",
+  "nextVersion": "16.5.1",
+  "listenerCheck": {
+    "LocalAddress": "127.0.0.1",
+    "LocalPort": 3104,
+    "OwningProcess": 12312
+  },
+  "ssrProof": {
+    "status": "PASS",
+    "beforeItems": 6,
+    "mutatedItems": 7,
+    "restoredItems": 6,
+    "hydrationErrorsDuringMutation": 0,
+    "verifiedWithoutRebuild": true
+  },
+  "indexableRouteCount": 34,
+  "routeMatrix": [
+    {
+      "path": "/",
+      "status": 200,
+      "lang": "en",
+      "canonical": "http://127.0.0.1:3104/",
+      "hreflangs": 3,
+      "jsonLdBlocks": 1
+    },
+    {
+      "path": "/en/",
+      "status": 200,
+      "lang": "en",
+      "canonical": "http://127.0.0.1:3104/en/",
+      "hreflangs": 3,
+      "jsonLdBlocks": 1
+    },
+    {
+      "path": "/hi/",
+      "status": 200,
+      "lang": "hi",
+      "canonical": "http://127.0.0.1:3104/hi/",
+      "hreflangs": 3,
+      "jsonLdBlocks": 1
+    },
+    {
+      "path": "/en/features/",
+      "status": 200,
+      "lang": "en",
+      "canonical": "http://127.0.0.1:3104/en/features/",
+      "hreflangs": 3,
+      "jsonLdBlocks": 1
+    },
+    {
+      "path": "/hi/features/",
+      "status": 200,
+      "lang": "hi",
+      "canonical": "http://127.0.0.1:3104/hi/features/",
+      "hreflangs": 3,
+      "jsonLdBlocks": 1
+    },
+    {
+      "path": "/en/features/workflow-automation/",
+      "status": 200,
+      "lang": "en",
+      "canonical": "http://127.0.0.1:3104/en/features/workflow-automation/",
+      "hreflangs": 3,
+      "jsonLdBlocks": 1
+    },
+    {
+      "path": "/hi/features/workflow-automation/",
+      "status": 200,
+      "lang": "hi",
+      "canonical": "http://127.0.0.1:3104/hi/features/workflow-automation/",
+      "hreflangs": 3,
+      "jsonLdBlocks": 1
+    },
+    {
+      "path": "/en/features/approval-gates/",
+      "status": 200,
+      "lang": "en",
+      "canonical": "http://127.0.0.1:3104/en/features/approval-gates/",
+      "hreflangs": 3,
+      "jsonLdBlocks": 1
+    },
+    {
+      "path": "/hi/features/approval-gates/",
+      "status": 200,
+      "lang": "hi",
+      "canonical": "http://127.0.0.1:3104/hi/features/approval-gates/",
+      "hreflangs": 3,
+      "jsonLdBlocks": 1
+    },
+    {
+      "path": "/en/features/sla-tracking/",
+      "status": 200,
+      "lang": "en",
+      "canonical": "http://127.0.0.1:3104/en/features/sla-tracking/",
+      "hreflangs": 3,
+      "jsonLdBlocks": 1
+    },
+    {
+      "path": "/hi/features/sla-tracking/",
+      "status": 200,
+      "lang": "hi",
+      "canonical": "http://127.0.0.1:3104/hi/features/sla-tracking/",
+      "hreflangs": 3,
+      "jsonLdBlocks": 1
+    },
+    {
+      "path": "/en/features/audit-trails/",
+      "status": 200,
+      "lang": "en",
+      "canonical": "http://127.0.0.1:3104/en/features/audit-trails/",
+      "hreflangs": 3,
+      "jsonLdBlocks": 1
+    },
+    {
+      "path": "/hi/features/audit-trails/",
+      "status": 200,
+      "lang": "hi",
+      "canonical": "http://127.0.0.1:3104/hi/features/audit-trails/",
+      "hreflangs": 3,
+      "jsonLdBlocks": 1
+    },
+    {
+      "path": "/en/pricing/",
+      "status": 200,
+      "lang": "en",
+      "canonical": "http://127.0.0.1:3104/en/pricing/",
+      "hreflangs": 3,
+      "jsonLdBlocks": 1
+    },
+    {
+      "path": "/hi/pricing/",
+      "status": 200,
+      "lang": "hi",
+      "canonical": "http://127.0.0.1:3104/hi/pricing/",
+      "hreflangs": 3,
+      "jsonLdBlocks": 1
+    },
+    {
+      "path": "/en/templates/",
+      "status": 200,
+      "lang": "en",
+      "canonical": "http://127.0.0.1:3104/en/templates/",
+      "hreflangs": 3,
+      "jsonLdBlocks": 1
+    },
+    {
+      "path": "/hi/templates/",
+      "status": 200,
+      "lang": "hi",
+      "canonical": "http://127.0.0.1:3104/hi/templates/",
+      "hreflangs": 3,
+      "jsonLdBlocks": 1
+    },
+    {
+      "path": "/en/resources/",
+      "status": 200,
+      "lang": "en",
+      "canonical": "http://127.0.0.1:3104/en/resources/",
+      "hreflangs": 3,
+      "jsonLdBlocks": 1
+    },
+    {
+      "path": "/hi/resources/",
+      "status": 200,
+      "lang": "hi",
+      "canonical": "http://127.0.0.1:3104/hi/resources/",
+      "hreflangs": 3,
+      "jsonLdBlocks": 1
+    },
+    {
+      "path": "/en/resources/project-management/",
+      "status": 200,
+      "lang": "en",
+      "canonical": "http://127.0.0.1:3104/en/resources/project-management/",
+      "hreflangs": 3,
+      "jsonLdBlocks": 1
+    },
+    {
+      "path": "/hi/resources/project-management/",
+      "status": 200,
+      "lang": "hi",
+      "canonical": "http://127.0.0.1:3104/hi/resources/project-management/",
+      "hreflangs": 3,
+      "jsonLdBlocks": 1
+    },
+    {
+      "path": "/en/resources/task-vs-workflow/",
+      "status": 200,
+      "lang": "en",
+      "canonical": "http://127.0.0.1:3104/en/resources/task-vs-workflow/",
+      "hreflangs": 3,
+      "jsonLdBlocks": 1
+    },
+    {
+      "path": "/hi/resources/task-vs-workflow/",
+      "status": 200,
+      "lang": "hi",
+      "canonical": "http://127.0.0.1:3104/hi/resources/task-vs-workflow/",
+      "hreflangs": 3,
+      "jsonLdBlocks": 1
+    },
+    {
+      "path": "/en/resources/recurring-work/",
+      "status": 200,
+      "lang": "en",
+      "canonical": "http://127.0.0.1:3104/en/resources/recurring-work/",
+      "hreflangs": 3,
+      "jsonLdBlocks": 1
+    },
+    {
+      "path": "/hi/resources/recurring-work/",
+      "status": 200,
+      "lang": "hi",
+      "canonical": "http://127.0.0.1:3104/hi/resources/recurring-work/",
+      "hreflangs": 3,
+      "jsonLdBlocks": 1
+    },
+    {
+      "path": "/en/resources/audit-changelog/",
+      "status": 200,
+      "lang": "en",
+      "canonical": "http://127.0.0.1:3104/en/resources/audit-changelog/",
+      "hreflangs": 2,
+      "jsonLdBlocks": 1
+    },
+    {
+      "path": "/en/about/",
+      "status": 200,
+      "lang": "en",
+      "canonical": "http://127.0.0.1:3104/en/about/",
+      "hreflangs": 3,
+      "jsonLdBlocks": 1
+    },
+    {
+      "path": "/hi/about/",
+      "status": 200,
+      "lang": "hi",
+      "canonical": "http://127.0.0.1:3104/hi/about/",
+      "hreflangs": 3,
+      "jsonLdBlocks": 1
+    },
+    {
+      "path": "/en/contact/",
+      "status": 200,
+      "lang": "en",
+      "canonical": "http://127.0.0.1:3104/en/contact/",
+      "hreflangs": 3,
+      "jsonLdBlocks": 1
+    },
+    {
+      "path": "/hi/contact/",
+      "status": 200,
+      "lang": "hi",
+      "canonical": "http://127.0.0.1:3104/hi/contact/",
+      "hreflangs": 3,
+      "jsonLdBlocks": 1
+    },
+    {
+      "path": "/en/privacy/",
+      "status": 200,
+      "lang": "en",
+      "canonical": "http://127.0.0.1:3104/en/privacy/",
+      "hreflangs": 3,
+      "jsonLdBlocks": 1
+    },
+    {
+      "path": "/hi/privacy/",
+      "status": 200,
+      "lang": "hi",
+      "canonical": "http://127.0.0.1:3104/hi/privacy/",
+      "hreflangs": 3,
+      "jsonLdBlocks": 1
+    },
+    {
+      "path": "/en/terms/",
+      "status": 200,
+      "lang": "en",
+      "canonical": "http://127.0.0.1:3104/en/terms/",
+      "hreflangs": 3,
+      "jsonLdBlocks": 1
+    },
+    {
+      "path": "/hi/terms/",
+      "status": 200,
+      "lang": "hi",
+      "canonical": "http://127.0.0.1:3104/hi/terms/",
+      "hreflangs": 3,
+      "jsonLdBlocks": 1
+    }
+  ],
+  "notFoundChecks": [
+    {
+      "path": "/hi/resources/audit-changelog/",
+      "status": 404,
+      "robotsMeta": "noindex"
+    },
+    {
+      "path": "/fr/",
+      "status": 404,
+      "robotsMeta": "noindex"
+    },
+    {
+      "path": "/de/",
+      "status": 404,
+      "robotsMeta": "noindex"
+    },
+    {
+      "path": "/en/does-not-exist/",
+      "status": 404,
+      "robotsMeta": "noindex"
+    },
+    {
+      "path": "/random-404-probe/",
+      "status": 404,
+      "robotsMeta": "noindex"
+    }
+  ],
+  "redirectChecks": [
+    {
+      "source": "/blog/",
+      "status": 301,
+      "location": "/en/resources/"
+    },
+    {
+      "source": "/blog",
+      "status": 301,
+      "location": "/en/resources/"
+    },
+    {
+      "source": "/blog/runway-in-plain-english/",
+      "status": 301,
+      "location": "/en/resources/recurring-work/"
+    },
+    {
+      "source": "/blog/why-spreadsheet-forecasts-break/",
+      "status": 301,
+      "location": "/en/resources/task-vs-workflow/"
+    },
+    {
+      "source": "/pricing-old/",
+      "status": 301,
+      "location": "/en/pricing/"
+    },
+    {
+      "source": "/pricing-old",
+      "status": 301,
+      "location": "/en/pricing/"
+    }
+  ],
+  "rankxErrorCount": 0,
+  "sitemapCount": 34,
+  "crawlerCheckCount": 30,
+  "crawlUnreached": 0,
+  "responsiveCount": 49,
+  "axePagesPassed": 12,
+  "axeViolationsTotal": 0,
+  "interactiveResults": {
+    "mobileDrawer": "PASS",
+    "languageSwitcher": "PASS",
+    "pricingToggleHi": "PASS",
+    "consentAndPiiScrubber": {
+      "scrubbedSearch": "?utm_source=demo_e2e",
+      "preConsentPageViews": 0,
+      "postConsentPageViews": 1,
+      "withdrawalStoppedTelemetry": true
+    },
+    "contactEnquiryE2E": {
+      "invalidBlockedClientSide": true,
+      "simulated502ZeroLeads": true,
+      "doubleClickSinglePost": true,
+      "generateLeadCount": 1,
+      "referenceId": "FP-DEMO-MXK2G00J"
+    },
+    "jsDisabledReadability": "PASS (6/6 routes including live SSR)"
+  }
+}

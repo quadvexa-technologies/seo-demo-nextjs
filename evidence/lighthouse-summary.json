@@ -1,0 +1,821 @@
+{
+  "capturedAt": "2026-12-12T07:21:47.126Z",
+  "origin": "http://127.0.0.1:3104",
+  "totalIndexableSeo100": 34,
+  "primaryResults": {
+    "en-home": {
+      "route": "/en/",
+      "mobile": {
+        "runs": [
+          {
+            "perf": 96,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "lcpMs": 2259,
+            "tbtMs": 153,
+            "cls": 0,
+            "fcpMs": 1818,
+            "ttfbMs": 8,
+            "bytes": 242844
+          },
+          {
+            "perf": 95,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "lcpMs": 2249,
+            "tbtMs": 161,
+            "cls": 0,
+            "fcpMs": 1815,
+            "ttfbMs": 10,
+            "bytes": 242843
+          },
+          {
+            "perf": 93,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "lcpMs": 2356,
+            "tbtMs": 198,
+            "cls": 0,
+            "fcpMs": 2064,
+            "ttfbMs": 7,
+            "bytes": 242843
+          }
+        ],
+        "median": {
+          "perf": 95,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "lcpMs": 2259,
+          "tbtMs": 161,
+          "cls": 0,
+          "fcpMs": 1818,
+          "ttfbMs": 8,
+          "bytes": 242843
+        }
+      },
+      "desktop": {
+        "runs": [
+          {
+            "perf": 100,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "lcpMs": 619,
+            "tbtMs": 0,
+            "cls": 0,
+            "fcpMs": 552,
+            "ttfbMs": 8,
+            "bytes": 268963
+          },
+          {
+            "perf": 100,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "lcpMs": 550,
+            "tbtMs": 0,
+            "cls": 0,
+            "fcpMs": 487,
+            "ttfbMs": 7,
+            "bytes": 268962
+          },
+          {
+            "perf": 100,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "lcpMs": 585,
+            "tbtMs": 1,
+            "cls": 0,
+            "fcpMs": 517,
+            "ttfbMs": 5,
+            "bytes": 268965
+          }
+        ],
+        "median": {
+          "perf": 100,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "lcpMs": 585,
+          "tbtMs": 0,
+          "cls": 0,
+          "fcpMs": 517,
+          "ttfbMs": 7,
+          "bytes": 268963
+        }
+      }
+    },
+    "hi-home": {
+      "route": "/hi/",
+      "mobile": {
+        "runs": [
+          {
+            "perf": 94,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "lcpMs": 2310,
+            "tbtMs": 171,
+            "cls": 0,
+            "fcpMs": 2034,
+            "ttfbMs": 9,
+            "bytes": 247350
+          },
+          {
+            "perf": 95,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "lcpMs": 2271,
+            "tbtMs": 161,
+            "cls": 0,
+            "fcpMs": 1984,
+            "ttfbMs": 8,
+            "bytes": 247350
+          },
+          {
+            "perf": 92,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "lcpMs": 2338,
+            "tbtMs": 223,
+            "cls": 0,
+            "fcpMs": 2001,
+            "ttfbMs": 9,
+            "bytes": 247350
+          }
+        ],
+        "median": {
+          "perf": 94,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "lcpMs": 2310,
+          "tbtMs": 171,
+          "cls": 0,
+          "fcpMs": 2001,
+          "ttfbMs": 9,
+          "bytes": 247350
+        }
+      },
+      "desktop": {
+        "runs": [
+          {
+            "perf": 100,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "lcpMs": 616,
+            "tbtMs": 0,
+            "cls": 0,
+            "fcpMs": 551,
+            "ttfbMs": 9,
+            "bytes": 275967
+          },
+          {
+            "perf": 99,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "lcpMs": 704,
+            "tbtMs": 13,
+            "cls": 0,
+            "fcpMs": 619,
+            "ttfbMs": 7,
+            "bytes": 275968
+          },
+          {
+            "perf": 100,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "lcpMs": 641,
+            "tbtMs": 16,
+            "cls": 0,
+            "fcpMs": 554,
+            "ttfbMs": 6,
+            "bytes": 275970
+          }
+        ],
+        "median": {
+          "perf": 100,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "lcpMs": 641,
+          "tbtMs": 13,
+          "cls": 0,
+          "fcpMs": 554,
+          "ttfbMs": 7,
+          "bytes": 275968
+        }
+      }
+    },
+    "en-feature": {
+      "route": "/en/features/workflow-automation/",
+      "mobile": {
+        "runs": [
+          {
+            "perf": 97,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "lcpMs": 2088,
+            "tbtMs": 110,
+            "cls": 0,
+            "fcpMs": 1822,
+            "ttfbMs": 5,
+            "bytes": 232145
+          },
+          {
+            "perf": 98,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "lcpMs": 2156,
+            "tbtMs": 75,
+            "cls": 0,
+            "fcpMs": 1641,
+            "ttfbMs": 4,
+            "bytes": 232145
+          },
+          {
+            "perf": 96,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "lcpMs": 2105,
+            "tbtMs": 143,
+            "cls": 0,
+            "fcpMs": 1852,
+            "ttfbMs": 8,
+            "bytes": 232145
+          }
+        ],
+        "median": {
+          "perf": 97,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "lcpMs": 2105,
+          "tbtMs": 110,
+          "cls": 0,
+          "fcpMs": 1822,
+          "ttfbMs": 5,
+          "bytes": 232145
+        }
+      },
+      "desktop": {
+        "runs": [
+          {
+            "perf": 100,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "lcpMs": 546,
+            "tbtMs": 4,
+            "cls": 0,
+            "fcpMs": 480,
+            "ttfbMs": 6,
+            "bytes": 267893
+          },
+          {
+            "perf": 100,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "lcpMs": 462,
+            "tbtMs": 0,
+            "cls": 0,
+            "fcpMs": 416,
+            "ttfbMs": 5,
+            "bytes": 267891
+          },
+          {
+            "perf": 100,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "lcpMs": 455,
+            "tbtMs": 0,
+            "cls": 0,
+            "fcpMs": 400,
+            "ttfbMs": 5,
+            "bytes": 267893
+          }
+        ],
+        "median": {
+          "perf": 100,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "lcpMs": 462,
+          "tbtMs": 0,
+          "cls": 0,
+          "fcpMs": 416,
+          "ttfbMs": 5,
+          "bytes": 267893
+        }
+      }
+    },
+    "en-templates-ssr": {
+      "route": "/en/templates/",
+      "mobile": {
+        "runs": [
+          {
+            "perf": 97,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "lcpMs": 2065,
+            "tbtMs": 145,
+            "cls": 0,
+            "fcpMs": 1736,
+            "ttfbMs": 53,
+            "bytes": 216508
+          },
+          {
+            "perf": 98,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "lcpMs": 2018,
+            "tbtMs": 103,
+            "cls": 0,
+            "fcpMs": 1593,
+            "ttfbMs": 17,
+            "bytes": 216515
+          },
+          {
+            "perf": 98,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "lcpMs": 2029,
+            "tbtMs": 110,
+            "cls": 0,
+            "fcpMs": 1670,
+            "ttfbMs": 16,
+            "bytes": 216507
+          }
+        ],
+        "median": {
+          "perf": 98,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "lcpMs": 2029,
+          "tbtMs": 110,
+          "cls": 0,
+          "fcpMs": 1670,
+          "ttfbMs": 17,
+          "bytes": 216508
+        }
+      },
+      "desktop": {
+        "runs": [
+          {
+            "perf": 100,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "lcpMs": 502,
+            "tbtMs": 1,
+            "cls": 0,
+            "fcpMs": 441,
+            "ttfbMs": 14,
+            "bytes": 256374
+          },
+          {
+            "perf": 100,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "lcpMs": 481,
+            "tbtMs": 0,
+            "cls": 0,
+            "fcpMs": 425,
+            "ttfbMs": 16,
+            "bytes": 256368
+          },
+          {
+            "perf": 100,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "lcpMs": 471,
+            "tbtMs": 0,
+            "cls": 0,
+            "fcpMs": 423,
+            "ttfbMs": 13,
+            "bytes": 256370
+          }
+        ],
+        "median": {
+          "perf": 100,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "lcpMs": 481,
+          "tbtMs": 0,
+          "cls": 0,
+          "fcpMs": 425,
+          "ttfbMs": 14,
+          "bytes": 256370
+        }
+      }
+    },
+    "hi-article": {
+      "route": "/hi/resources/project-management/",
+      "mobile": {
+        "runs": [
+          {
+            "perf": 96,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "lcpMs": 2099,
+            "tbtMs": 167,
+            "cls": 0,
+            "fcpMs": 1833,
+            "ttfbMs": 9,
+            "bytes": 236910
+          },
+          {
+            "perf": 93,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "lcpMs": 2063,
+            "tbtMs": 251,
+            "cls": 0,
+            "fcpMs": 1758,
+            "ttfbMs": 6,
+            "bytes": 236910
+          },
+          {
+            "perf": 95,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "lcpMs": 2073,
+            "tbtMs": 184,
+            "cls": 0,
+            "fcpMs": 1781,
+            "ttfbMs": 6,
+            "bytes": 236910
+          }
+        ],
+        "median": {
+          "perf": 95,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "lcpMs": 2073,
+          "tbtMs": 184,
+          "cls": 0,
+          "fcpMs": 1781,
+          "ttfbMs": 6,
+          "bytes": 236910
+        }
+      },
+      "desktop": {
+        "runs": [
+          {
+            "perf": 100,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "lcpMs": 548,
+            "tbtMs": 16,
+            "cls": 0,
+            "fcpMs": 470,
+            "ttfbMs": 7,
+            "bytes": 275429
+          },
+          {
+            "perf": 100,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "lcpMs": 518,
+            "tbtMs": 0,
+            "cls": 0,
+            "fcpMs": 462,
+            "ttfbMs": 5,
+            "bytes": 275426
+          },
+          {
+            "perf": 100,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "lcpMs": 555,
+            "tbtMs": 0,
+            "cls": 0,
+            "fcpMs": 499,
+            "ttfbMs": 8,
+            "bytes": 275427
+          }
+        ],
+        "median": {
+          "perf": 100,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "lcpMs": 548,
+          "tbtMs": 0,
+          "cls": 0,
+          "fcpMs": 470,
+          "ttfbMs": 7,
+          "bytes": 275427
+        }
+      }
+    },
+    "en-contact": {
+      "route": "/en/contact/",
+      "mobile": {
+        "runs": [
+          {
+            "perf": 96,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "lcpMs": 2208,
+            "tbtMs": 146,
+            "cls": 0,
+            "fcpMs": 1654,
+            "ttfbMs": 5,
+            "bytes": 229919
+          },
+          {
+            "perf": 94,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "lcpMs": 2259,
+            "tbtMs": 209,
+            "cls": 0,
+            "fcpMs": 1754,
+            "ttfbMs": 5,
+            "bytes": 229919
+          },
+          {
+            "perf": 95,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "lcpMs": 2249,
+            "tbtMs": 185,
+            "cls": 0,
+            "fcpMs": 1655,
+            "ttfbMs": 6,
+            "bytes": 229919
+          }
+        ],
+        "median": {
+          "perf": 95,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "lcpMs": 2249,
+          "tbtMs": 185,
+          "cls": 0,
+          "fcpMs": 1655,
+          "ttfbMs": 5,
+          "bytes": 229919
+        }
+      },
+      "desktop": {
+        "runs": [
+          {
+            "perf": 100,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "lcpMs": 500,
+            "tbtMs": 0,
+            "cls": 0,
+            "fcpMs": 439,
+            "ttfbMs": 4,
+            "bytes": 258573
+          },
+          {
+            "perf": 100,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "lcpMs": 458,
+            "tbtMs": 0,
+            "cls": 0,
+            "fcpMs": 394,
+            "ttfbMs": 3,
+            "bytes": 258573
+          },
+          {
+            "perf": 100,
+            "a11y": 100,
+            "bp": 100,
+            "seo": 100,
+            "lcpMs": 462,
+            "tbtMs": 0,
+            "cls": 0,
+            "fcpMs": 407,
+            "ttfbMs": 6,
+            "bytes": 258572
+          }
+        ],
+        "median": {
+          "perf": 100,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "lcpMs": 462,
+          "tbtMs": 0,
+          "cls": 0,
+          "fcpMs": 407,
+          "ttfbMs": 4,
+          "bytes": 258573
+        }
+      }
+    }
+  },
+  "allSeoScores": [
+    {
+      "route": "/",
+      "seo": 100,
+      "source": "seo-only"
+    },
+    {
+      "route": "/en/",
+      "seo": 100,
+      "source": "3x-full-mobile-median"
+    },
+    {
+      "route": "/hi/",
+      "seo": 100,
+      "source": "3x-full-mobile-median"
+    },
+    {
+      "route": "/en/features/",
+      "seo": 100,
+      "source": "seo-only"
+    },
+    {
+      "route": "/hi/features/",
+      "seo": 100,
+      "source": "seo-only"
+    },
+    {
+      "route": "/en/features/workflow-automation/",
+      "seo": 100,
+      "source": "3x-full-mobile-median"
+    },
+    {
+      "route": "/hi/features/workflow-automation/",
+      "seo": 100,
+      "source": "seo-only"
+    },
+    {
+      "route": "/en/features/approval-gates/",
+      "seo": 100,
+      "source": "seo-only"
+    },
+    {
+      "route": "/hi/features/approval-gates/",
+      "seo": 100,
+      "source": "seo-only"
+    },
+    {
+      "route": "/en/features/sla-tracking/",
+      "seo": 100,
+      "source": "seo-only"
+    },
+    {
+      "route": "/hi/features/sla-tracking/",
+      "seo": 100,
+      "source": "seo-only"
+    },
+    {
+      "route": "/en/features/audit-trails/",
+      "seo": 100,
+      "source": "seo-only"
+    },
+    {
+      "route": "/hi/features/audit-trails/",
+      "seo": 100,
+      "source": "seo-only"
+    },
+    {
+      "route": "/en/pricing/",
+      "seo": 100,
+      "source": "seo-only"
+    },
+    {
+      "route": "/hi/pricing/",
+      "seo": 100,
+      "source": "seo-only"
+    },
+    {
+      "route": "/en/templates/",
+      "seo": 100,
+      "source": "3x-full-mobile-median"
+    },
+    {
+      "route": "/hi/templates/",
+      "seo": 100,
+      "source": "seo-only"
+    },
+    {
+      "route": "/en/resources/",
+      "seo": 100,
+      "source": "seo-only"
+    },
+    {
+      "route": "/hi/resources/",
+      "seo": 100,
+      "source": "seo-only"
+    },
+    {
+      "route": "/en/resources/project-management/",
+      "seo": 100,
+      "source": "seo-only"
+    },
+    {
+      "route": "/hi/resources/project-management/",
+      "seo": 100,
+      "source": "3x-full-mobile-median"
+    },
+    {
+      "route": "/en/resources/task-vs-workflow/",
+      "seo": 100,
+      "source": "seo-only"
+    },
+    {
+      "route": "/hi/resources/task-vs-workflow/",
+      "seo": 100,
+      "source": "seo-only"
+    },
+    {
+      "route": "/en/resources/recurring-work/",
+      "seo": 100,
+      "source": "seo-only"
+    },
+    {
+      "route": "/hi/resources/recurring-work/",
+      "seo": 100,
+      "source": "seo-only"
+    },
+    {
+      "route": "/en/resources/audit-changelog/",
+      "seo": 100,
+      "source": "seo-only"
+    },
+    {
+      "route": "/en/about/",
+      "seo": 100,
+      "source": "seo-only"
+    },
+    {
+      "route": "/hi/about/",
+      "seo": 100,
+      "source": "seo-only"
+    },
+    {
+      "route": "/en/contact/",
+      "seo": 100,
+      "source": "3x-full-mobile-median"
+    },
+    {
+      "route": "/hi/contact/",
+      "seo": 100,
+      "source": "seo-only"
+    },
+    {
+      "route": "/en/privacy/",
+      "seo": 100,
+      "source": "seo-only"
+    },
+    {
+      "route": "/hi/privacy/",
+      "seo": 100,
+      "source": "seo-only"
+    },
+    {
+      "route": "/en/terms/",
+      "seo": 100,
+      "source": "seo-only"
+    },
+    {
+      "route": "/hi/terms/",
+      "seo": 100,
+      "source": "seo-only"
+    }
+  ]
+}

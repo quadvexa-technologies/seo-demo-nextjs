@@ -1,0 +1,1398 @@
+{
+  "capturedAt": "2026-12-12T06:26:25.303Z",
+  "upstreamRepo": "https://github.com/Cloudzyro/template-saas-landing",
+  "upstreamCommit": "69c97d9491e031ad97ed1cf34242f8302f9f1125",
+  "baselineLocalCommit": "a072f6d",
+  "nextVersion": "16.4.6",
+  "renderingMode": "output: export (Static HTML only; 0 SSR routes)",
+  "routeChecks": [
+    {
+      "path": "/",
+      "status": 200,
+      "bytes": 78876,
+      "lang": "en-US",
+      "title": "Tallyrise: revenue forecasting for small teams",
+      "canonical": "http://127.0.0.1:3104/",
+      "hreflangs": [],
+      "jsonLdCount": 0,
+      "h1": "Know next quarter&#x27;s revenue before it happens"
+    },
+    {
+      "path": "/blog/",
+      "status": 200,
+      "bytes": 22491,
+      "lang": "en-US",
+      "title": "Blog | Tallyrise",
+      "canonical": "http://127.0.0.1:3104/blog/",
+      "hreflangs": [],
+      "jsonLdCount": 0,
+      "h1": "Notes on clear numbers"
+    },
+    {
+      "path": "/blog/runway-in-plain-english/",
+      "status": 200,
+      "bytes": 24800,
+      "lang": "en-US",
+      "title": "Runway, in plain English | Tallyrise",
+      "canonical": "http://127.0.0.1:3104/blog/runway-in-plain-english/",
+      "hreflangs": [],
+      "jsonLdCount": 0,
+      "h1": "Runway, in plain English"
+    },
+    {
+      "path": "/blog/why-spreadsheet-forecasts-break/",
+      "status": 200,
+      "bytes": 25723,
+      "lang": "en-US",
+      "title": "Why spreadsheet forecasts break (and what to do instead) | Tallyrise",
+      "canonical": "http://127.0.0.1:3104/blog/why-spreadsheet-forecasts-break/",
+      "hreflangs": [],
+      "jsonLdCount": 0,
+      "h1": "Why spreadsheet forecasts break (and what to do instead)"
+    },
+    {
+      "path": "/robots.txt",
+      "status": 200,
+      "bytes": 67,
+      "lang": null,
+      "title": null,
+      "canonical": null,
+      "hreflangs": [],
+      "jsonLdCount": 0,
+      "h1": null
+    },
+    {
+      "path": "/sitemap.xml",
+      "status": 200,
+      "bytes": 655,
+      "lang": null,
+      "title": null,
+      "canonical": null,
+      "hreflangs": [],
+      "jsonLdCount": 0,
+      "h1": null
+    },
+    {
+      "path": "/en/",
+      "status": 404,
+      "bytes": 19579,
+      "lang": "en-US",
+      "title": "Tallyrise: revenue forecasting for small teams",
+      "canonical": "http://127.0.0.1:3104/",
+      "hreflangs": [],
+      "jsonLdCount": 0,
+      "h1": "We couldn&#x27;t find that page"
+    },
+    {
+      "path": "/hi/",
+      "status": 404,
+      "bytes": 19579,
+      "lang": "en-US",
+      "title": "Tallyrise: revenue forecasting for small teams",
+      "canonical": "http://127.0.0.1:3104/",
+      "hreflangs": [],
+      "jsonLdCount": 0,
+      "h1": "We couldn&#x27;t find that page"
+    },
+    {
+      "path": "/pricing/",
+      "status": 404,
+      "bytes": 19579,
+      "lang": "en-US",
+      "title": "Tallyrise: revenue forecasting for small teams",
+      "canonical": "http://127.0.0.1:3104/",
+      "hreflangs": [],
+      "jsonLdCount": 0,
+      "h1": "We couldn&#x27;t find that page"
+    },
+    {
+      "path": "/nonexistent-probe",
+      "status": 404,
+      "bytes": 19579,
+      "lang": "en-US",
+      "title": "Tallyrise: revenue forecasting for small teams",
+      "canonical": "http://127.0.0.1:3104/",
+      "hreflangs": [],
+      "jsonLdCount": 0,
+      "h1": "We couldn&#x27;t find that page"
+    }
+  ],
+  "rankx": {
+    "home": {
+      "exitCode": 0,
+      "data": {
+        "tool": "audit-page",
+        "version": "1.0.0",
+        "input": "http://127.0.0.1:3104/",
+        "checked": true,
+        "status": 200,
+        "facts": {
+          "url": "http://127.0.0.1:3104/",
+          "textChars": 4743,
+          "words": 799,
+          "bytes": 78902,
+          "lang": "en-US",
+          "headings": 23,
+          "h1Count": 1,
+          "title": "Tallyrise: revenue forecasting for small teams",
+          "description": "Tallyrise turns your invoices, subscriptions and pipeline into a forecast you can trust, updated every morning. Join the waitlist.",
+          "canonical": "http://127.0.0.1:3104/",
+          "robotsMeta": [],
+          "xRobotsTag": null,
+          "ogImage": "http://127.0.0.1:3104/og.png",
+          "images": 0,
+          "jsonLdBlocks": 0,
+          "types": [],
+          "firstParagraph": {
+            "words": 25,
+            "opening": "statement",
+            "sample": "Tallyrise connects to your billing, bank and CRM, then builds a forecast that updates itself every morning. No spreadsheets to babysit, no finance degree needed"
+          },
+          "charset": "utf-8"
+        },
+        "findings": [
+          {
+            "level": "info",
+            "rule": "server-text",
+            "message": "4743 characters (799 words) of visible text in the raw HTML"
+          },
+          {
+            "level": "info",
+            "rule": "canonical",
+            "message": "canonical points at this URL"
+          },
+          {
+            "level": "info",
+            "rule": "json-ld",
+            "message": "no JSON-LD. Not required: a matched study of 1,885 already-cited pages found adding schema did not raise AI citations, but Google still uses it for rich results."
+          },
+          {
+            "level": "info",
+            "rule": "answer-first",
+            "message": "first paragraph has 25 words and opens with a plain statement, not a question or preamble: \"Tallyrise connects to your billing, bank and CRM, then builds a forecast that updates itself every morning. No...\""
+          }
+        ],
+        "summary": "0 error(s), 0 warning(s), 4 info"
+      }
+    },
+    "blog": {
+      "exitCode": 0,
+      "data": {
+        "tool": "audit-page",
+        "version": "1.0.0",
+        "input": "http://127.0.0.1:3104/blog/",
+        "checked": true,
+        "status": 200,
+        "facts": {
+          "url": "http://127.0.0.1:3104/blog/",
+          "textChars": 755,
+          "words": 125,
+          "bytes": 22493,
+          "lang": "en-US",
+          "headings": 6,
+          "h1Count": 1,
+          "title": "Blog | Tallyrise",
+          "description": "Notes on forecasting, cash and running a small company with clear numbers.",
+          "canonical": "http://127.0.0.1:3104/blog/",
+          "robotsMeta": [],
+          "xRobotsTag": null,
+          "ogImage": "http://127.0.0.1:3104/og.png",
+          "images": 0,
+          "jsonLdBlocks": 0,
+          "types": [],
+          "firstParagraph": {
+            "words": 11,
+            "opening": "statement",
+            "sample": "Forecasting, cash and running a small company without a finance team."
+          },
+          "charset": "utf-8"
+        },
+        "findings": [
+          {
+            "level": "info",
+            "rule": "server-text",
+            "message": "755 characters (125 words) of visible text in the raw HTML"
+          },
+          {
+            "level": "info",
+            "rule": "canonical",
+            "message": "canonical points at this URL"
+          },
+          {
+            "level": "info",
+            "rule": "json-ld",
+            "message": "no JSON-LD. Not required: a matched study of 1,885 already-cited pages found adding schema did not raise AI citations, but Google still uses it for rich results."
+          },
+          {
+            "level": "info",
+            "rule": "answer-first",
+            "message": "first paragraph has 11 words and opens with a plain statement, not a question or preamble: \"Forecasting, cash and running a small company without a finance team.\""
+          }
+        ],
+        "summary": "0 error(s), 0 warning(s), 4 info"
+      }
+    },
+    "post1": {
+      "exitCode": 0,
+      "data": {
+        "tool": "audit-page",
+        "version": "1.0.0",
+        "input": "http://127.0.0.1:3104/blog/runway-in-plain-english/",
+        "checked": true,
+        "status": 200,
+        "facts": {
+          "url": "http://127.0.0.1:3104/blog/runway-in-plain-english/",
+          "textChars": 1814,
+          "words": 318,
+          "bytes": 24802,
+          "lang": "en-US",
+          "headings": 11,
+          "h1Count": 1,
+          "title": "Runway, in plain English | Tallyrise",
+          "description": "A friendly guide to the one number every founder should know, and how to keep it honest.",
+          "canonical": "http://127.0.0.1:3104/blog/runway-in-plain-english/",
+          "robotsMeta": [],
+          "xRobotsTag": null,
+          "ogImage": "http://127.0.0.1:3104/og.png",
+          "images": 0,
+          "jsonLdBlocks": 0,
+          "types": [],
+          "firstParagraph": {
+            "words": 8,
+            "opening": "statement",
+            "sample": "Theo Marsh / September 16, 2026 / 4 min read"
+          },
+          "charset": "utf-8"
+        },
+        "findings": [
+          {
+            "level": "info",
+            "rule": "server-text",
+            "message": "1814 characters (318 words) of visible text in the raw HTML"
+          },
+          {
+            "level": "info",
+            "rule": "canonical",
+            "message": "canonical points at this URL"
+          },
+          {
+            "level": "info",
+            "rule": "json-ld",
+            "message": "no JSON-LD. Not required: a matched study of 1,885 already-cited pages found adding schema did not raise AI citations, but Google still uses it for rich results."
+          },
+          {
+            "level": "info",
+            "rule": "answer-first",
+            "message": "first paragraph has 8 words and opens with a plain statement, not a question or preamble: \"Theo Marsh / September 16, 2026 / 4 min read\""
+          }
+        ],
+        "summary": "0 error(s), 0 warning(s), 4 info"
+      }
+    },
+    "sitemap": {
+      "exitCode": 0,
+      "data": {
+        "tool": "check-sitemap",
+        "version": "1.0.0",
+        "input": "http://127.0.0.1:3104/sitemap.xml",
+        "checked": true,
+        "discovery": "given",
+        "sitemaps": [
+          {
+            "source": "http://127.0.0.1:3104/sitemap.xml",
+            "type": "urlset",
+            "count": 4
+          }
+        ],
+        "urls": 4,
+        "fetched": 4,
+        "clean": 4,
+        "results": [
+          {
+            "loc": "http://127.0.0.1:3104/",
+            "lastmod": null,
+            "status": 200,
+            "problems": [],
+            "unreachable": null,
+            "blocked": null
+          },
+          {
+            "loc": "http://127.0.0.1:3104/blog/",
+            "lastmod": null,
+            "status": 200,
+            "problems": [],
+            "unreachable": null,
+            "blocked": null
+          },
+          {
+            "loc": "http://127.0.0.1:3104/blog/why-spreadsheet-forecasts-break/",
+            "lastmod": "2026-10-28",
+            "status": 200,
+            "problems": [],
+            "unreachable": null,
+            "blocked": null
+          },
+          {
+            "loc": "http://127.0.0.1:3104/blog/runway-in-plain-english/",
+            "lastmod": "2026-09-16",
+            "status": 200,
+            "problems": [],
+            "unreachable": null,
+            "blocked": null
+          }
+        ],
+        "findings": [
+          {
+            "level": "info",
+            "rule": "lastmod-missing",
+            "message": "2 of 4 URLs have no lastmod"
+          }
+        ],
+        "summary": "0 error(s), 0 warning(s), 1 info"
+      }
+    },
+    "crawlers": {
+      "exitCode": 0,
+      "data": {
+        "tool": "check-crawlers",
+        "version": "1.0.0",
+        "input": "http://127.0.0.1:3104",
+        "checked": true,
+        "robotsSource": "http://127.0.0.1:3104/robots.txt",
+        "robotsStatus": 200,
+        "fetchState": "ok",
+        "path": "/",
+        "groups": 1,
+        "sitemaps": [
+          "http://127.0.0.1:3104/sitemap.xml"
+        ],
+        "controls": {
+          "browser": {
+            "status": 200,
+            "signal": "ok",
+            "server": null,
+            "cfMitigated": false
+          },
+          "curl": {
+            "status": 200,
+            "signal": "ok",
+            "server": null,
+            "cfMitigated": false
+          },
+          "botsSkipped": false
+        },
+        "bots": [
+          {
+            "label": "GPTBot",
+            "token": "GPTBot",
+            "vendor": "OpenAI",
+            "purpose": "training",
+            "compliance": "honoured",
+            "robotsNote": "OpenAI: \"Disallowing GPTBot indicates a site's content should not be used in training generative AI foundation models.\" Blocking it does not affect ChatGPT search, which OAI-SearchBot controls.",
+            "docsUrl": "https://developers.openai.com/api/docs/bots",
+            "hasUa": true,
+            "allowed": true,
+            "via": "star",
+            "matchedAgent": "*",
+            "rule": {
+              "type": "allow",
+              "length": 1,
+              "pattern": "/"
+            },
+            "evidence": {
+              "status": 200,
+              "signal": "ok",
+              "server": null,
+              "cfMitigated": false
+            },
+            "verdict": "open"
+          },
+          {
+            "label": "OAI-SearchBot",
+            "token": "OAI-SearchBot",
+            "vendor": "OpenAI",
+            "purpose": "search",
+            "compliance": "honoured",
+            "robotsNote": "OpenAI: \"it can take ~24 hours from a site's robots.txt update for our systems to adjust.\" Its robots.txt fetches may carry an extra \"robots.txt\" marker in the user agent.",
+            "docsUrl": "https://developers.openai.com/api/docs/bots",
+            "hasUa": true,
+            "allowed": true,
+            "via": "star",
+            "matchedAgent": "*",
+            "rule": {
+              "type": "allow",
+              "length": 1,
+              "pattern": "/"
+            },
+            "evidence": {
+              "status": 200,
+              "signal": "ok",
+              "server": null,
+              "cfMitigated": false
+            },
+            "verdict": "open"
+          },
+          {
+            "label": "ChatGPT-User",
+            "token": "ChatGPT-User",
+            "vendor": "OpenAI",
+            "purpose": "user-fetch",
+            "compliance": "may-ignore",
+            "robotsNote": "OpenAI: \"Because these actions are initiated by a user, robots.txt rules may not apply.\"",
+            "docsUrl": "https://developers.openai.com/api/docs/bots",
+            "hasUa": true,
+            "allowed": true,
+            "via": "star",
+            "matchedAgent": "*",
+            "rule": {
+              "type": "allow",
+              "length": 1,
+              "pattern": "/"
+            },
+            "evidence": {
+              "status": 200,
+              "signal": "ok",
+              "server": null,
+              "cfMitigated": false
+            },
+            "verdict": "signal-only"
+          },
+          {
+            "label": "ChatGPT Cloud browser",
+            "token": null,
+            "vendor": "OpenAI",
+            "purpose": "user-fetch",
+            "compliance": "unverifiable",
+            "robotsNote": "OpenAI documents request signing, not robots.txt: each request carries a Signature-Agent header set to \"https://chatgpt.com\" and is signed with Web Bot Auth (RFC 9421). CDNs list it as ChatGPT Agent.",
+            "docsUrl": "https://help.openai.com/en/articles/11845367-chatgpt-works-cloud-browser-allowlisting",
+            "hasUa": false,
+            "allowed": null,
+            "via": "no-token",
+            "matchedAgent": null,
+            "rule": null,
+            "note": "OpenAI documents request signing, not robots.txt: each request carries a Signature-Agent header set to \"https://chatgpt.com\" and is signed with Web Bot Auth (RFC 9421). CDNs list it as ChatGPT Agent.",
+            "evidence": null,
+            "verdict": "unverifiable"
+          },
+          {
+            "label": "ClaudeBot",
+            "token": "ClaudeBot",
+            "vendor": "Anthropic",
+            "purpose": "training",
+            "compliance": "honoured",
+            "robotsNote": "Anthropic: \"Anthropic's Bots respect 'do not crawl' signals by honoring industry standard directives in robots.txt.\" It also supports the non-standard Crawl-delay extension.",
+            "docsUrl": "https://support.claude.com/en/articles/8896518",
+            "hasUa": true,
+            "allowed": true,
+            "via": "star",
+            "matchedAgent": "*",
+            "rule": {
+              "type": "allow",
+              "length": 1,
+              "pattern": "/"
+            },
+            "evidence": {
+              "status": 200,
+              "signal": "ok",
+              "server": null,
+              "cfMitigated": false
+            },
+            "verdict": "open"
+          },
+          {
+            "label": "Claude-SearchBot",
+            "token": "Claude-SearchBot",
+            "vendor": "Anthropic",
+            "purpose": "search",
+            "compliance": "honoured",
+            "robotsNote": null,
+            "docsUrl": "https://support.claude.com/en/articles/8896518",
+            "hasUa": true,
+            "allowed": true,
+            "via": "star",
+            "matchedAgent": "*",
+            "rule": {
+              "type": "allow",
+              "length": 1,
+              "pattern": "/"
+            },
+            "evidence": {
+              "status": 200,
+              "signal": "ok",
+              "server": null,
+              "cfMitigated": false
+            },
+            "verdict": "open"
+          },
+          {
+            "label": "Claude-User",
+            "token": "Claude-User",
+            "vendor": "Anthropic",
+            "purpose": "user-fetch",
+            "compliance": "honoured",
+            "robotsNote": "Anthropic lists Claude-User under the same robots.txt commitment as its other bots: \"Disabling Claude-User on your site prevents our system from retrieving your content in response to a user query.\"",
+            "docsUrl": "https://support.claude.com/en/articles/8896518",
+            "hasUa": true,
+            "allowed": true,
+            "via": "star",
+            "matchedAgent": "*",
+            "rule": {
+              "type": "allow",
+              "length": 1,
+              "pattern": "/"
+            },
+            "evidence": {
+              "status": 200,
+              "signal": "ok",
+              "server": null,
+              "cfMitigated": false
+            },
+            "verdict": "open"
+          },
+          {
+            "label": "PerplexityBot",
+            "token": "PerplexityBot",
+            "vendor": "Perplexity AI",
+            "purpose": "search",
+            "compliance": "honoured",
+            "robotsNote": "Perplexity says changes may take up to 24 hours to take effect.",
+            "docsUrl": "https://docs.perplexity.ai/docs/resources/perplexity-crawlers",
+            "hasUa": true,
+            "allowed": true,
+            "via": "star",
+            "matchedAgent": "*",
+            "rule": {
+              "type": "allow",
+              "length": 1,
+              "pattern": "/"
+            },
+            "evidence": {
+              "status": 200,
+              "signal": "ok",
+              "server": null,
+              "cfMitigated": false
+            },
+            "verdict": "open"
+          },
+          {
+            "label": "Perplexity-User",
+            "token": "Perplexity-User",
+            "vendor": "Perplexity AI",
+            "purpose": "user-fetch",
+            "compliance": "may-ignore",
+            "robotsNote": "Perplexity: \"Since a user requested the fetch, this fetcher generally ignores robots.txt rules.\"",
+            "docsUrl": "https://docs.perplexity.ai/docs/resources/perplexity-crawlers",
+            "hasUa": true,
+            "allowed": true,
+            "via": "star",
+            "matchedAgent": "*",
+            "rule": {
+              "type": "allow",
+              "length": 1,
+              "pattern": "/"
+            },
+            "evidence": {
+              "status": 200,
+              "signal": "ok",
+              "server": null,
+              "cfMitigated": false
+            },
+            "verdict": "signal-only"
+          },
+          {
+            "label": "Googlebot",
+            "token": "Googlebot",
+            "vendor": "Google",
+            "purpose": "search",
+            "compliance": "honoured",
+            "robotsNote": "Google: common crawlers \"always obey robots.txt rules when crawling automatically\". Google publishes the user agent with a placeholder Chrome/W.X.Y.Z version, so the probe substitutes a concrete one.",
+            "docsUrl": "https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers",
+            "hasUa": true,
+            "allowed": true,
+            "via": "star",
+            "matchedAgent": "*",
+            "rule": {
+              "type": "allow",
+              "length": 1,
+              "pattern": "/"
+            },
+            "evidence": {
+              "status": 200,
+              "signal": "ok",
+              "server": null,
+              "cfMitigated": false
+            },
+            "verdict": "open"
+          },
+          {
+            "label": "Google-Extended",
+            "token": "Google-Extended",
+            "vendor": "Google",
+            "purpose": "control-token",
+            "compliance": "not-applicable",
+            "robotsNote": "Blocking Google-Extended does not remove a site from AI Overviews. Search Console's Search generative AI setting does, and so do snippet controls and noindex.",
+            "docsUrl": "https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers",
+            "hasUa": false,
+            "allowed": true,
+            "via": "star",
+            "matchedAgent": "*",
+            "rule": {
+              "type": "allow",
+              "length": 1,
+              "pattern": "/"
+            },
+            "evidence": null,
+            "verdict": "policy-only"
+          },
+          {
+            "label": "Google-CloudVertexBot",
+            "token": "Google-CloudVertexBot",
+            "vendor": "Google",
+            "purpose": "search",
+            "compliance": "honoured",
+            "robotsNote": "Google documents only a user agent substring, \"Google-CloudVertexBot\", so there is no probe. Its robots.txt tokens are Google-CloudVertexBot and Googlebot.",
+            "docsUrl": "https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers",
+            "hasUa": false,
+            "allowed": true,
+            "via": "star",
+            "matchedAgent": "*",
+            "rule": {
+              "type": "allow",
+              "length": 1,
+              "pattern": "/"
+            },
+            "evidence": null,
+            "verdict": "unknown"
+          },
+          {
+            "label": "Google-Agent",
+            "token": "Google-Agent",
+            "vendor": "Google",
+            "purpose": "user-fetch",
+            "compliance": "may-ignore",
+            "robotsNote": "Google: user-triggered fetchers \"generally ignore robots.txt rules\". The published user agent carries a placeholder Chrome/W.X.Y.Z version, so the probe substitutes a concrete one.",
+            "docsUrl": "https://developers.google.com/crawling/docs/crawlers-fetchers/google-user-triggered-fetchers",
+            "hasUa": true,
+            "allowed": true,
+            "via": "star",
+            "matchedAgent": "*",
+            "rule": {
+              "type": "allow",
+              "length": 1,
+              "pattern": "/"
+            },
+            "evidence": {
+              "status": 200,
+              "signal": "ok",
+              "server": null,
+              "cfMitigated": false
+            },
+            "verdict": "signal-only"
+          },
+          {
+            "label": "Google-GeminiNotebook",
+            "token": "Google-GeminiNotebook",
+            "vendor": "Google",
+            "purpose": "user-fetch",
+            "compliance": "may-ignore",
+            "robotsNote": "Google: user-triggered fetchers \"generally ignore robots.txt rules\". Formerly Google-NotebookLM, which Google listed as \"supported until August 2026\".",
+            "docsUrl": "https://developers.google.com/crawling/docs/crawlers-fetchers/google-user-triggered-fetchers",
+            "hasUa": true,
+            "allowed": true,
+            "via": "star",
+            "matchedAgent": "*",
+            "rule": {
+              "type": "allow",
+              "length": 1,
+              "pattern": "/"
+            },
+            "evidence": {
+              "status": 200,
+              "signal": "ok",
+              "server": null,
+              "cfMitigated": false
+            },
+            "verdict": "signal-only"
+          },
+          {
+            "label": "meta-externalagent",
+            "token": "meta-externalagent",
+            "vendor": "Meta Platforms",
+            "purpose": "training",
+            "compliance": "honoured",
+            "robotsNote": "Meta: \"In order to block these crawlers, add a disallow for the relevant crawler to robots.txt.\" Changes can take up to 24 hours.",
+            "docsUrl": "https://developers.facebook.com/documentation/sharing/webmasters/web-crawlers",
+            "hasUa": true,
+            "allowed": true,
+            "via": "star",
+            "matchedAgent": "*",
+            "rule": {
+              "type": "allow",
+              "length": 1,
+              "pattern": "/"
+            },
+            "evidence": {
+              "status": 200,
+              "signal": "ok",
+              "server": null,
+              "cfMitigated": false
+            },
+            "verdict": "open"
+          },
+          {
+            "label": "meta-webindexer",
+            "token": "meta-webindexer",
+            "vendor": "Meta Platforms",
+            "purpose": "search",
+            "compliance": "honoured",
+            "robotsNote": null,
+            "docsUrl": "https://developers.facebook.com/documentation/sharing/webmasters/web-crawlers",
+            "hasUa": true,
+            "allowed": true,
+            "via": "star",
+            "matchedAgent": "*",
+            "rule": {
+              "type": "allow",
+              "length": 1,
+              "pattern": "/"
+            },
+            "evidence": {
+              "status": 200,
+              "signal": "ok",
+              "server": null,
+              "cfMitigated": false
+            },
+            "verdict": "open"
+          },
+          {
+            "label": "meta-externalfetcher",
+            "token": "meta-externalfetcher",
+            "vendor": "Meta Platforms",
+            "purpose": "user-fetch",
+            "compliance": "may-ignore",
+            "robotsNote": "Meta: \"this crawler may bypass robots.txt rules\".",
+            "docsUrl": "https://developers.facebook.com/documentation/sharing/webmasters/web-crawlers",
+            "hasUa": true,
+            "allowed": true,
+            "via": "star",
+            "matchedAgent": "*",
+            "rule": {
+              "type": "allow",
+              "length": 1,
+              "pattern": "/"
+            },
+            "evidence": {
+              "status": 200,
+              "signal": "ok",
+              "server": null,
+              "cfMitigated": false
+            },
+            "verdict": "signal-only"
+          },
+          {
+            "label": "Amazonbot",
+            "token": "Amazonbot",
+            "vendor": "Amazon",
+            "purpose": "training",
+            "compliance": "honoured",
+            "robotsNote": "Amazon: its automated crawlers respect the Robots Exclusion Protocol, but \"They do not support the crawl-delay directive\", and the noarchive meta tag means \"do not use the page for model training\". The published user agent carries a placeholder Chrome/W.X.Y.Z version.",
+            "docsUrl": "https://developer.amazon.com/amazonbot",
+            "hasUa": true,
+            "allowed": true,
+            "via": "star",
+            "matchedAgent": "*",
+            "rule": {
+              "type": "allow",
+              "length": 1,
+              "pattern": "/"
+            },
+            "evidence": {
+              "status": 200,
+              "signal": "ok",
+              "server": null,
+              "cfMitigated": false
+            },
+            "verdict": "open"
+          },
+          {
+            "label": "Amzn-SearchBot",
+            "token": "Amzn-SearchBot",
+            "vendor": "Amazon",
+            "purpose": "search",
+            "compliance": "honoured",
+            "robotsNote": "Amazon: \"If robots.txt files don't mention Amzn-SearchBot but allow other search bots, Amzn-SearchBot will crawl in accordance with the robots.txt directives given to other search bots.\" Amazon does not name those bots. Crawl-delay is not supported.",
+            "docsUrl": "https://developer.amazon.com/amazonbot",
+            "hasUa": true,
+            "allowed": true,
+            "via": "star",
+            "matchedAgent": "*",
+            "rule": {
+              "type": "allow",
+              "length": 1,
+              "pattern": "/"
+            },
+            "evidence": {
+              "status": 200,
+              "signal": "ok",
+              "server": null,
+              "cfMitigated": false
+            },
+            "verdict": "open"
+          },
+          {
+            "label": "Amzn-User",
+            "token": "Amzn-User",
+            "vendor": "Amazon",
+            "purpose": "user-fetch",
+            "compliance": "may-ignore",
+            "robotsNote": "Amazon: \"Because actions taken by Amzn-User can be initiated by a user, it may not follow all robots.txt directives.\" It does not crawl for generative AI model training.",
+            "docsUrl": "https://developer.amazon.com/amazonbot",
+            "hasUa": true,
+            "allowed": true,
+            "via": "star",
+            "matchedAgent": "*",
+            "rule": {
+              "type": "allow",
+              "length": 1,
+              "pattern": "/"
+            },
+            "evidence": {
+              "status": 200,
+              "signal": "ok",
+              "server": null,
+              "cfMitigated": false
+            },
+            "verdict": "signal-only"
+          },
+          {
+            "label": "Applebot",
+            "token": "Applebot",
+            "vendor": "Apple",
+            "purpose": "search",
+            "compliance": "honoured",
+            "robotsNote": "Apple: \"If robots instructions don't mention Applebot but mention Googlebot, the Apple robot will follow Googlebot instructions.\" Apple's own example also shows Applebot obeying the * group alongside its own group, which RFC 9309 does not do, so a named Applebot group may block more than this checker reports. Crawl-delay is not supported.",
+            "docsUrl": "https://support.apple.com/en-us/119829",
+            "hasUa": true,
+            "allowed": true,
+            "via": "star",
+            "matchedAgent": "*",
+            "rule": {
+              "type": "allow",
+              "length": 1,
+              "pattern": "/"
+            },
+            "evidence": {
+              "status": 200,
+              "signal": "ok",
+              "server": null,
+              "cfMitigated": false
+            },
+            "verdict": "open"
+          },
+          {
+            "label": "Applebot-Extended",
+            "token": "Applebot-Extended",
+            "vendor": "Apple",
+            "purpose": "control-token",
+            "compliance": "not-applicable",
+            "robotsNote": "Apple: \"Webpages that disallow Applebot-Extended can still be included in search results.\" To keep content out of AI-generated answers in Siri and Search, Apple points to the nosnippet meta tag instead.",
+            "docsUrl": "https://support.apple.com/en-us/119829",
+            "hasUa": false,
+            "allowed": true,
+            "via": "star",
+            "matchedAgent": "*",
+            "rule": {
+              "type": "allow",
+              "length": 1,
+              "pattern": "/"
+            },
+            "evidence": null,
+            "verdict": "policy-only"
+          },
+          {
+            "label": "CCBot",
+            "token": "CCBot",
+            "vendor": "Common Crawl",
+            "purpose": "training",
+            "compliance": "honoured",
+            "robotsNote": null,
+            "docsUrl": "https://commoncrawl.org/ccbot",
+            "hasUa": true,
+            "allowed": true,
+            "via": "star",
+            "matchedAgent": "*",
+            "rule": {
+              "type": "allow",
+              "length": 1,
+              "pattern": "/"
+            },
+            "evidence": {
+              "status": 200,
+              "signal": "ok",
+              "server": null,
+              "cfMitigated": false
+            },
+            "verdict": "open"
+          },
+          {
+            "label": "MistralAI-Training",
+            "token": "MistralAI-Training",
+            "vendor": "Mistral",
+            "purpose": "training",
+            "compliance": "honoured",
+            "robotsNote": "Mistral: \"Webmasters can disallow this user agent in their robots.txt file.\" Mistral publishes no IP list for it.",
+            "docsUrl": "https://docs.mistral.ai/robots",
+            "hasUa": true,
+            "allowed": true,
+            "via": "star",
+            "matchedAgent": "*",
+            "rule": {
+              "type": "allow",
+              "length": 1,
+              "pattern": "/"
+            },
+            "evidence": {
+              "status": 200,
+              "signal": "ok",
+              "server": null,
+              "cfMitigated": false
+            },
+            "verdict": "open"
+          },
+          {
+            "label": "MistralAI-Index",
+            "token": "MistralAI-Index",
+            "vendor": "Mistral",
+            "purpose": "search",
+            "compliance": "honoured",
+            "robotsNote": null,
+            "docsUrl": "https://docs.mistral.ai/robots",
+            "hasUa": true,
+            "allowed": true,
+            "via": "star",
+            "matchedAgent": "*",
+            "rule": {
+              "type": "allow",
+              "length": 1,
+              "pattern": "/"
+            },
+            "evidence": {
+              "status": 200,
+              "signal": "ok",
+              "server": null,
+              "cfMitigated": false
+            },
+            "verdict": "open"
+          },
+          {
+            "label": "MistralAI-User",
+            "token": "MistralAI-User",
+            "vendor": "Mistral",
+            "purpose": "user-fetch",
+            "compliance": "honoured",
+            "robotsNote": "Mistral: \"MistralAI-User governs which sites these user requests can be made to.\"",
+            "docsUrl": "https://docs.mistral.ai/robots",
+            "hasUa": true,
+            "allowed": true,
+            "via": "star",
+            "matchedAgent": "*",
+            "rule": {
+              "type": "allow",
+              "length": 1,
+              "pattern": "/"
+            },
+            "evidence": {
+              "status": 200,
+              "signal": "ok",
+              "server": null,
+              "cfMitigated": false
+            },
+            "verdict": "open"
+          },
+          {
+            "label": "DuckAssistBot",
+            "token": "DuckAssistBot",
+            "vendor": "DuckDuckGo",
+            "purpose": "search",
+            "compliance": "honoured",
+            "robotsNote": "DuckDuckGo: a robots.txt disallow \"will take effect after 72 hours\", and opting out \"does not impact organic search rankings\".",
+            "docsUrl": "https://duckduckgo.com/duckduckgo-help-pages/results/duckassistbot/",
+            "hasUa": true,
+            "allowed": true,
+            "via": "star",
+            "matchedAgent": "*",
+            "rule": {
+              "type": "allow",
+              "length": 1,
+              "pattern": "/"
+            },
+            "evidence": {
+              "status": 200,
+              "signal": "ok",
+              "server": null,
+              "cfMitigated": false
+            },
+            "verdict": "open"
+          },
+          {
+            "label": "Bingbot",
+            "token": "Bingbot",
+            "vendor": "Microsoft",
+            "purpose": "search",
+            "compliance": "honoured",
+            "robotsNote": "Bing's guidelines list \"Blocking Bingbot in your robots.txt file\" as something to avoid. NOARCHIVE keeps content out of Copilot responses and NOCACHE limits Copilot to URL, title and snippet. The published user agent carries a placeholder Chrome/W.X.Y.Z (Edge) version.",
+            "docsUrl": "https://www.bing.com/webmasters/help/which-crawlers-does-bing-use-8c184ec0",
+            "hasUa": true,
+            "allowed": true,
+            "via": "star",
+            "matchedAgent": "*",
+            "rule": {
+              "type": "allow",
+              "length": 1,
+              "pattern": "/"
+            },
+            "evidence": {
+              "status": 200,
+              "signal": "ok",
+              "server": null,
+              "cfMitigated": false
+            },
+            "verdict": "open"
+          },
+          {
+            "label": "Bytespider",
+            "token": "Bytespider",
+            "vendor": "ByteDance (Toutiao Search)",
+            "purpose": "search",
+            "compliance": "unverifiable",
+            "robotsNote": "The Toutiao page documents the user agent, ten IP ranges and reverse DNS to *.bytedance.com, but makes no statement about robots.txt; third-party logs report it being ignored.",
+            "docsUrl": "https://zhanzhang.toutiao.com/docs/intro/26899",
+            "hasUa": true,
+            "allowed": true,
+            "via": "star",
+            "matchedAgent": "*",
+            "rule": {
+              "type": "allow",
+              "length": 1,
+              "pattern": "/"
+            },
+            "evidence": {
+              "status": 200,
+              "signal": "ok",
+              "server": null,
+              "cfMitigated": false
+            },
+            "verdict": "open"
+          },
+          {
+            "label": "xAI (Grok)",
+            "token": null,
+            "vendor": "xAI",
+            "purpose": "training",
+            "compliance": "unverifiable",
+            "robotsNote": "Names such as GrokBot and xAI-Bot circulate but are not documented by xAI; reports describe fetches under generic browser user agents.",
+            "docsUrl": null,
+            "hasUa": false,
+            "allowed": null,
+            "via": "no-token",
+            "matchedAgent": null,
+            "rule": null,
+            "note": "Names such as GrokBot and xAI-Bot circulate but are not documented by xAI; reports describe fetches under generic browser user agents.",
+            "evidence": null,
+            "verdict": "unverifiable"
+          }
+        ],
+        "llmsTxt": {
+          "state": "absent",
+          "status": 404
+        },
+        "findings": [
+          {
+            "level": "info",
+            "rule": "probe-caveat",
+            "message": "probes send each crawler's user agent from this machine's IP. Sites that verify crawlers by IP or reverse DNS can treat a probe differently from the real crawler."
+          },
+          {
+            "level": "info",
+            "rule": "llms-txt",
+            "message": "no /llms.txt (HTTP 404). Not a fault: no major AI search engine documents using it, and Google says it neither helps nor hurts Search."
+          }
+        ],
+        "summary": "0 error(s), 0 warning(s), 2 info"
+      }
+    },
+    "crawl": {
+      "exitCode": 0,
+      "data": {
+        "tool": "crawl-site",
+        "version": "1.0.0",
+        "input": "http://127.0.0.1:3104",
+        "checked": true,
+        "start": "http://127.0.0.1:3104/",
+        "hosts": [
+          "127.0.0.1:3104"
+        ],
+        "robots": {
+          "status": 200,
+          "state": "ok",
+          "crawlDelay": null,
+          "ignored": false
+        },
+        "sitemap": {
+          "discovery": "robots.txt lists 1",
+          "read": [
+            {
+              "source": "http://127.0.0.1:3104/sitemap.xml",
+              "type": "urlset",
+              "count": 4
+            }
+          ],
+          "urls": 4,
+          "complete": true
+        },
+        "max": 30,
+        "fetched": 4,
+        "capped": false,
+        "linkCrawlComplete": true,
+        "counts": {
+          "html": 4,
+          "redirects": 0,
+          "errors": 0,
+          "blocked": 0,
+          "unreachable": 0,
+          "robotsBlocked": 0,
+          "unfetched": 0
+        },
+        "depth": {
+          "distribution": {
+            "0": 1,
+            "1": 1,
+            "2": 2
+          },
+          "unreachedFromStart": 0
+        },
+        "pages": [
+          {
+            "url": "http://127.0.0.1:3104/",
+            "status": 200,
+            "redirectsTo": null,
+            "depth": 0,
+            "inlinks": 3,
+            "inSitemap": true,
+            "title": "Tallyrise: revenue forecasting for small teams",
+            "description": "Tallyrise turns your invoices, subscriptions and pipeline into a forecast you can trust, updated every morning. Join the waitlist.",
+            "h1": 1,
+            "canonical": "http://127.0.0.1:3104/",
+            "noindex": null,
+            "blocked": null,
+            "error": null
+          },
+          {
+            "url": "http://127.0.0.1:3104/blog/",
+            "status": 200,
+            "redirectsTo": null,
+            "depth": 1,
+            "inlinks": 3,
+            "inSitemap": true,
+            "title": "Blog | Tallyrise",
+            "description": "Notes on forecasting, cash and running a small company with clear numbers.",
+            "h1": 1,
+            "canonical": "http://127.0.0.1:3104/blog/",
+            "noindex": null,
+            "blocked": null,
+            "error": null
+          },
+          {
+            "url": "http://127.0.0.1:3104/blog/why-spreadsheet-forecasts-break/",
+            "status": 200,
+            "redirectsTo": null,
+            "depth": 2,
+            "inlinks": 1,
+            "inSitemap": true,
+            "title": "Why spreadsheet forecasts break (and what to do instead) | Tallyrise",
+            "description": "Most small-team forecasts fail for the same three reasons. None of them is bad math.",
+            "h1": 1,
+            "canonical": "http://127.0.0.1:3104/blog/why-spreadsheet-forecasts-break/",
+            "noindex": null,
+            "blocked": null,
+            "error": null
+          },
+          {
+            "url": "http://127.0.0.1:3104/blog/runway-in-plain-english/",
+            "status": 200,
+            "redirectsTo": null,
+            "depth": 2,
+            "inlinks": 1,
+            "inSitemap": true,
+            "title": "Runway, in plain English | Tallyrise",
+            "description": "A friendly guide to the one number every founder should know, and how to keep it honest.",
+            "h1": 1,
+            "canonical": "http://127.0.0.1:3104/blog/runway-in-plain-english/",
+            "noindex": null,
+            "blocked": null,
+            "error": null
+          }
+        ],
+        "findings": [],
+        "summary": "0 error(s), 0 warning(s), 0 info"
+      }
+    }
+  },
+  "a11yResults": [
+    {
+      "route": "/",
+      "viewport": "desktop",
+      "overflow": false,
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "axe": {
+        "violations": [],
+        "passes": 45
+      }
+    },
+    {
+      "route": "/blog/",
+      "viewport": "desktop",
+      "overflow": false,
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "axe": {
+        "violations": [],
+        "passes": 35
+      }
+    },
+    {
+      "route": "/",
+      "viewport": "mobile",
+      "overflow": false,
+      "consoleErrors": [],
+      "axe": {
+        "violations": [],
+        "passes": 45
+      }
+    },
+    {
+      "route": "/blog/",
+      "viewport": "mobile",
+      "overflow": false,
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "axe": {
+        "violations": [],
+        "passes": 35
+      }
+    }
+  ],
+  "lhSummary": {
+    "mobile": {
+      "runs": [
+        {
+          "perf": 84,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "lcpMs": 4424,
+          "tbtMs": 63,
+          "cls": 0,
+          "fcpMs": 1838,
+          "ttfbMs": 2,
+          "bytes": 622785
+        },
+        {
+          "perf": 83,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "lcpMs": 4439,
+          "tbtMs": 66,
+          "cls": 0,
+          "fcpMs": 1949,
+          "ttfbMs": 2,
+          "bytes": 622785
+        },
+        {
+          "perf": 83,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "lcpMs": 4512,
+          "tbtMs": 53,
+          "cls": 0,
+          "fcpMs": 1882,
+          "ttfbMs": 2,
+          "bytes": 622785
+        }
+      ],
+      "median": {
+        "perf": 83,
+        "a11y": 100,
+        "bp": 100,
+        "seo": 100,
+        "lcpMs": 4439,
+        "tbtMs": 63,
+        "cls": 0,
+        "fcpMs": 1882,
+        "ttfbMs": 2,
+        "bytes": 622785
+      }
+    },
+    "desktop": {
+      "runs": [
+        {
+          "perf": 99,
+          "a11y": 100,
+          "bp": 96,
+          "seo": 100,
+          "lcpMs": 893,
+          "tbtMs": 18,
+          "cls": 0,
+          "fcpMs": 446,
+          "ttfbMs": 2,
+          "bytes": 643094
+        },
+        {
+          "perf": 99,
+          "a11y": 100,
+          "bp": 96,
+          "seo": 100,
+          "lcpMs": 880,
+          "tbtMs": 5,
+          "cls": 0,
+          "fcpMs": 465,
+          "ttfbMs": 3,
+          "bytes": 643094
+        },
+        {
+          "perf": 99,
+          "a11y": 100,
+          "bp": 96,
+          "seo": 100,
+          "lcpMs": 831,
+          "tbtMs": 0,
+          "cls": 0,
+          "fcpMs": 442,
+          "ttfbMs": 2,
+          "bytes": 643094
+        }
+      ],
+      "median": {
+        "perf": 99,
+        "a11y": 100,
+        "bp": 96,
+        "seo": 100,
+        "lcpMs": 880,
+        "tbtMs": 5,
+        "cls": 0,
+        "fcpMs": 446,
+        "ttfbMs": 2,
+        "bytes": 643094
+      }
+    }
+  }
+}
